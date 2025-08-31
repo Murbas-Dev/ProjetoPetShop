@@ -1,0 +1,250 @@
+/* ------------------------------
+   RESET GERAL E CONFIGURAÇÕES BÁSICAS
+------------------------------ */
+* {
+    margin: 0; /* Remove margens padrão do navegador */
+    padding: 0; /* Remove espaçamentos internos padrão */
+    box-sizing: border-box; /* Inclui padding e borda no cálculo do tamanho total */
+    font-family: sans-serif; /* Fonte padrão da página */
+}
+
+body {
+    overflow-x: hidden; /* Impede rolagem horizontal (ex: se algo ultrapassar a largura da tela) */
+}
+
+
+/* ------------------------------
+   SEÇÃO BANNER PRINCIPAL (TOPO)
+------------------------------ */
+.secao-banner {
+    width: 100%;
+    padding: 120px 80px;
+    background-image: url("img/banner-topo.jpg"); /* Imagem de fundo */
+    background-position: center;
+    background-size: cover; /* Cobre todo o espaço disponível */
+}
+
+/* Informações do logo e subtítulo da Pet Boutique */
+.secao-banner-cont1 {
+    max-width: 250px;
+    color: #3c184e;
+    text-align: center;
+}
+
+.secao-banner-cont1 img {
+    width: 30px; /* Tamanho da patinha */
+    margin-right: 5px;
+}
+
+.secao-banner-cont1 .para1 {
+    font-size: 35px;
+    margin-top: 0px;
+    margin-bottom: 5px;
+}
+
+.secao-banner-cont1 .para2 {
+    font-size: 14px;
+    margin: 0px;
+}
+
+/* Caixa com título e botão "Fale Conosco" */
+.secao-banner-cont2 {
+    max-width: 1024px;
+    margin: 70px auto 0 auto;
+    padding: 40px;
+    background-color: #ffffffc4; /* Branco com transparência */
+    border-radius: 10px;
+    box-shadow: 0px 8px 32px #1f26875e; /* Sombra suave */
+    text-align: center;
+}
+
+.secao-banner-cont2 h1 {
+    font-size: 60px;
+    color: #3c184e;
+    font-weight: 800;
+    margin: 0px 0px 40px 0px;
+}
+
+.secao-banner-cont2 p {
+    width: 200px;
+    margin: 0 auto;
+    padding: 10px 25px;
+    border-radius: 10px;
+    background-color: #3c184e;
+    font-size: 20px;
+    color: #fff;
+}
+
+/* Link do WhatsApp */
+.secao-banner-cont2 a {
+    text-decoration: none;
+    color: #fff;
+}
+
+/* Ícone do WhatsApp */
+.secao-banner-cont2 img {
+    width: 20px;
+}
+
+
+/* ------------------------------
+   SEÇÃO SERVIÇOS
+------------------------------ */
+.secao-servicos {
+    width: 100vw;
+    padding: 120px 80px;
+}
+
+/* Título da seção */
+.secao-servicos h3 {
+    font-size: 36px;
+    color: #3c184e;
+    text-align: center;
+    margin: 0px 0px 45px 0px;
+}
+
+/* Lista com descrição dos serviços */
+.secao-servicos-list {
+    max-width: 800px;
+    margin: 0px auto 50px auto;
+    color: #3c184e;
+}
+
+.secao-servicos-list ul {
+    list-style-type: square; /* Marca de lista quadrada */
+}
+
+.secao-servicos-list li {
+    font-size: 20px;
+    margin: 0px 0px 20px 0px;
+}
+
+.secao-servicos-list span {
+    font-weight: 700; /* Negrito */
+    font-style: italic; /* Itálico */
+}
+
+/* Imagens representando cada serviço */
+.secao-servicos-img {
+    max-width: 800px;
+    margin: 0px auto;
+    text-align: center;
+}
+
+.secao-servicos-img img {
+    width: 150px;
+    height: 240px;
+    border-radius: 5px;
+    box-shadow: 3px 6px 10px 6px #0000005c; /* Sombra para destacar imagem */
+}
+
+
+/* ------------------------------
+   FAIXAS PROMOCIONAIS E REDES SOCIAIS
+------------------------------ */
+.faixas {
+    padding: 120px 80px;
+    background-color: #3c184e; /* Cor de fundo roxa */
+    text-align: center;
+}
+
+/* Texto da faixa */
+.faixas p {
+    max-width: 800px;
+    margin: 0px auto 50px auto;
+    font-size: 40px;
+    color: #fff;
+}
+
+.faixas span {
+    font-weight: 700;
+    font-style: italic;
+}
+
+/* Ícones de redes sociais */
+.faixas-cont a {
+    text-decoration: none;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.faixas-cont img {
+    width: 50px;
+    height: 50px;
+}
+
+
+/* ------------------------------
+   SEÇÃO MARCAS PARCEIRAS
+------------------------------ */
+.secao-marcas {
+    width: 100%;
+    padding: 120px 80px;
+}
+
+/* Título */
+.secao-marcas h3 {
+    font-size: 36px;
+    color: #3c184e;
+    text-align: center;
+    margin: 0px 0px 45px 0px;
+}
+
+/* Grade de marcas */
+.secao-marcas-cont {
+    max-width: 800px;
+    margin: 0px auto;
+    text-align: center;
+}
+
+.secao-marcas-cont img {
+    width: 148px;
+    height: 148px;
+    margin: 0px 15px;
+}
+
+
+/* ------------------------------
+   SEÇÃO ONDE ESTAMOS (GOOGLE MAPS)
+------------------------------ */
+.secao-onde-estamos {
+    width: 100%;
+    padding: 120px 80px;
+    text-align: center;
+}
+
+.secao-onde-estamos h3 {
+    font-size: 36px;
+    color: #3c184e;
+    margin: 0px 0px 45px 0px;
+}
+
+.secao-onde-estamos p {
+    font-size: 20px;
+    color: #3c184e;
+    margin: 0px 0px 45px 0px;
+}
+
+.secao-onde-estamos iframe {
+    width: 800px;
+    height: 450px;
+    border: none;
+}
+
+
+/* ------------------------------
+   RODAPÉ
+------------------------------ */
+.secao-rodape {
+    width: 100%;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    background-color: #3c184e;
+}
+
+.secao-rodape p {
+    font-size: 12px;
+    color: #fff;
+    text-align: center;
+}
+    
